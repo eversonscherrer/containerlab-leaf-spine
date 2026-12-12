@@ -1,0 +1,9 @@
+# Generated at runtime
+captures/
+results-*.txt
+clab-leaf-spine/
+.clab-leaf-spine.yml.bak
+*.bak
+
+# OS
+.DS_Store
